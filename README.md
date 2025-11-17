@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# 📊 Personal Finance Manager
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplikasi manajemen keuangan pribadi yang dibangun dengan React.js untuk membantu mengelola pemasukan dan pengeluaran dengan antarmuka yang user-friendly.
 
-## Available Scripts
+## ✨ Fitur Utama
 
-In the project directory, you can run:
+### 💰 Management Transaksi
+- **Tambah Transaksi** - Input pemasukan dan pengeluaran dengan deskripsi
+- **Hapus Transaksi** - Hapus transaksi yang tidak diperlukan
+- **Riwayat Transaksi** - Daftar lengkap semua transaksi dengan tanggal
 
-### `npm start`
+### 📈 Analytics & Reports
+- **Dashboard Overview** - Ringkasan saldo, pemasukan, dan pengeluaran
+- **Monthly Summary** - Ringkasan keuangan bulanan
+- **Budget Tracker** - Pelacakan anggaran bulanan dengan progress bar
+- **Visual Charts** - Grafik donut untuk pemasukan vs pengeluaran
+- **Expense by Category** - Grafik batang untuk pengeluaran per kategori
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🔍 Filter & Pencarian
+- **Pencarian Transaksi** - Cari transaksi berdasarkan deskripsi
+- **Filter by Type** - Filter berdasarkan pemasukan atau pengeluaran
+- **Filter by Month** - Lihat transaksi per bulan tertentu
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### ⚙️ Utility Features
+- **Dark Mode** - Toggle antara light dan dark mode
+- **Export Data** - Export laporan ke format CSV
+- **Local Storage** - Data tersimpan secara otomatis di browser
+- **Responsive Design** - Optimal di desktop, tablet, dan mobile
 
-### `npm test`
+## 🛠️ Teknologi yang Digunakan
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Frontend**: React.js 18, CSS3
+- **Charts**: Chart.js, react-chartjs-2
+- **State Management**: React Hooks (useState, useEffect)
+- **Storage**: Local Storage API
+- **Styling**: Custom CSS dengan CSS Grid & Flexbox
+- **Icons**: Emoji dan Unicode characters
 
-### `npm run build`
+## 📦 Instalasi dan Menjalankan
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Prerequisites
+- Node.js (versi 14 atau lebih tinggi)
+- npm atau yarn
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Langkah Instalasi
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. **Clone repository**
+```bash
+git clone <repository-url>
+cd finance-manager
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

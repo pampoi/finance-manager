@@ -1,0 +1,80 @@
+/* Dark Mode Styles */
+.dark-mode {
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.dark-mode .nav-tabs {
+  background-color: #2d2d2d;
+  border-bottom-color: #404040;
+}
+
+.dark-mode .tab-button {
+  color: #cccccc;
+}
+
+.dark-mode .tab-button:hover {
+  background: #363636;
+  color: #ffffff;
+}
+
+.dark-mode .tab-button.active {
+  color: #667eea;
+  background: #363636;
+}
+
+.dark-mode .balance,
+.dark-mode .inc-exp-container,
+.dark-mode .transaction-list,
+.dark-mode .add-transaction,
+.dark-mode .monthly-summary,
+.dark-mode .budget-tracker,
+.dark-mode .filter-container,
+.dark-mode .chart-container,
+.dark-mode .export-section {
+  background-color: #2d2d2d;
+  color: #ffffff;
+  border: 1px solid #404040;
+}
+
+.dark-mode .balance h2,
+.dark-mode .balance h3,
+.dark-mode .inc-exp-container h4,
+.dark-mode .transaction-list h3,
+.dark-mode .add-transaction h3,
+.dark-mode .monthly-summary h3,
+.dark-mode .budget-tracker h3,
+.dark-mode .filter-container h3,
+.dark-mode .chart-container h3,
+.dark-mode .export-section h3 {
+  color: #ffffff;
+}
+
+.dark-mode .form-control input,
+.dark-mode .form-control select {
+  background-color: #404040;
+  color: #ffffff;
+  border-color: #555;
+}
+
+.dark-mode .form-control input:focus,
+.dark-mode .form-control select:focus {
+  border-color: #667eea;
+}
+
+.dark-mode .form-control label {
+  color: #cccccc;
+}
+
+.dark-mode .list li {
+  border-bottom-color: #404040;
+}
+
+.dark-mode .list li:hover {
+  background-color: #363636;
+}
+
+.dark-mode .transaction-list h3 {
+  background-color: #2d2d2d;
+  border-bottom-color: #404040;
+}

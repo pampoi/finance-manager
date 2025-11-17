@@ -1,0 +1,81 @@
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .transactions-grid {
+    grid-template-columns: 300px 1fr;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px 15px;
+  }
+
+  .grid-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .transactions-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .transactions-sidebar {
+    position: static;
+  }
+
+  .nav-tabs {
+    margin-bottom: 1rem;
+  }
+
+  .tab-button {
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .balance-col,
+  .inc-exp-col {
+    min-height: auto;
+  }
+
+  .chart-col {
+    min-height: 300px;
+  }
+
+  .export-btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 10px 10px;
+  }
+
+  .nav-tabs {
+    flex-direction: column;
+  }
+
+  .tab-button {
+    padding: 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .overview-grid {
+    gap: 1rem;
+  }
+
+  .grid-row {
+    gap: 1rem;
+  }
+
+  .transactions-grid {
+    gap: 1rem;
+  }
+
+  .chart-container {
+    min-height: 250px;
+  }
+}

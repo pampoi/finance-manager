@@ -1,0 +1,130 @@
+/* Transaction component specific styles */
+.transaction-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: background-color 0.3s;
+  gap: 1rem;
+}
+
+.transaction-item:hover {
+  background-color: #f8f9fa;
+}
+
+.transaction-item:last-child {
+  border-bottom: none;
+}
+
+.transaction-item.plus {
+  border-right: 4px solid #2ecc71;
+}
+
+.transaction-item.minus {
+  border-right: 4px solid #e74c3c;
+}
+
+.transaction-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  gap: 1rem;
+}
+
+.transaction-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.transaction-text .description {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.transaction-text .date {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.transaction-amount {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.amount-text {
+  font-weight: 600;
+}
+
+.amount-text.positive {
+  color: #2ecc71;
+}
+
+.amount-text.negative {
+  color: #e74c3c;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.3s;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* Dark Mode */
+.dark-mode .transaction-item {
+  border-bottom-color: #404040;
+}
+
+.dark-mode .transaction-item:hover {
+  background-color: #363636;
+}
+
+.dark-mode .transaction-text .date {
+  color: #cccccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .transaction-item {
+    padding: 0.8rem 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .transaction-content {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .transaction-amount {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .transaction-item {
+    padding: 0.7rem;
+  }
+  
+  .transaction-text .date {
+    font-size: 0.7rem;
+  }
+  
+  .delete-btn {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.7rem;
+  }
+}

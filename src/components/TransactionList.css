@@ -1,0 +1,186 @@
+.transaction-list {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-height: 600px;
+  overflow-y: auto;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.transaction-list h3 {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #eee;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 1;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.transaction-list .list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.transaction-list .list li {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: background-color 0.3s;
+  gap: 1rem;
+}
+
+.transaction-list .list li:hover {
+  background-color: #f8f9fa;
+}
+
+.transaction-list .list li:last-child {
+  border-bottom: none;
+}
+
+.transaction-list .list li.plus {
+  border-right: 4px solid #2ecc71;
+}
+
+.transaction-list .list li.minus {
+  border-right: 4px solid #e74c3c;
+}
+
+.transaction-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  gap: 1rem;
+}
+
+.transaction-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.transaction-amount {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.3s;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+.no-transactions {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* Scrollbar styling */
+.transaction-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.transaction-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.transaction-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.transaction-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Dark Mode */
+.dark-mode .transaction-list {
+  background-color: #2d2d2d;
+  border: 1px solid #404040;
+}
+
+.dark-mode .transaction-list h3 {
+  background-color: #2d2d2d;
+  border-bottom-color: #404040;
+  color: #ffffff;
+}
+
+.dark-mode .transaction-list .list li {
+  border-bottom-color: #404040;
+}
+
+.dark-mode .transaction-list .list li:hover {
+  background-color: #363636;
+}
+
+.dark-mode .no-transactions {
+  color: #cccccc;
+}
+
+.dark-mode .transaction-list::-webkit-scrollbar-track {
+  background: #404040;
+}
+
+.dark-mode .transaction-list::-webkit-scrollbar-thumb {
+  background: #666;
+}
+
+.dark-mode .transaction-list::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .transaction-list {
+    max-height: 350px;
+  }
+  
+  .transaction-list .list li {
+    padding: 0.8rem 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .transaction-content {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .transaction-amount {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .transaction-list .list li {
+    padding: 0.7rem;
+  }
+  
+  .transaction-text small {
+    font-size: 0.7rem;
+  }
+  
+  .delete-btn {
+    padding: 0.2rem 0.4rem;
+    font-size: 0.7rem;
+  }
+}
